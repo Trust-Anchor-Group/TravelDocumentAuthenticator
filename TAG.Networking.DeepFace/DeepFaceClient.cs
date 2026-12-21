@@ -113,6 +113,7 @@ namespace TAG.Networking.DeepFace
 		/// </summary>
 		public void Dispose()
 		{
+			GC.SuppressFinalize(this);
 		}
 
 		/// <summary>

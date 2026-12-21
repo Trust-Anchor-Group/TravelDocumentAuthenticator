@@ -1,5 +1,4 @@
 ﻿using CoreJ2K;
-using CoreJ2K.Util;
 using NeuroAccess.Nfc;
 using NeuroAccess.Nfc.TravelDocuments;
 using NeuroAccess.Nfc.TravelDocuments.DataObjects;
