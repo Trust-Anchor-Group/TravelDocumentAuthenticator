@@ -4,6 +4,26 @@ Travel Documents Authenticator
 This repository provides an identity application authenticator based on information read from
 Travel Documents.
 
+Installable Package
+----------------------
+
+The `TAG.Identity.TravelDocuments` project has been made into a package that can be downloaded and installed on any
+[TAG Neuron](https://lab.tagroot.io/Documentation/Index.md).
+To create a package, that can be distributed or installed, you begin by creating a *manifest file*. The
+`TAG.Identity.TravelDocuments` project has a manifest file called `TAG.Identity.TravelDocuments.manifest`. It defines the
+assemblies and content files included in the package. You then use the `Waher.Utility.Install` and `Waher.Utility.Sign` command-line
+tools in the [IoT Gateway](https://github.com/PeterWaher/IoTGateway) repository, to create a package file and cryptographically
+sign it for secure distribution across the Neuron network.
+
+The Travel Documents Authenticator service is published as a package on TAG Neurons. If your Neuron is connected to this network, you can install the
+package using the following information:
+
+| Package information                                                                                                              ||
+|:-----------------|:---------------------------------------------------------------------------------------------------------------|
+| Package          | `TAG.TravelDocumentAuthenticator.package`                                                                      |
+| Installation key | `KHiocI9VrZBrF1OYmq3NXacRugv/UODtQG7gt0k1nav/9lzlc4VsTwEd16kjq9tU5L9/8C1v4weAe2b0b50a2d8c333759366f99e19132ef` |
+| More Information | TBD                                                                                                            |
+
 Building Solution
 --------------------
 
