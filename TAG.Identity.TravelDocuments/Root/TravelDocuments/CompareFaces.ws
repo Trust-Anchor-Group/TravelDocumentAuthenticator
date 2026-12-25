@@ -41,6 +41,9 @@ if Posted matches
 			ImageBin1:=Base64Decode(PImage1);
 			ImageBin2:=Base64Decode(PImage2);
 
+			if !(Decode(ImageBin1,PImage1ContentType) is SkiaSharp.SKImage) then Error("Unable to decode Image 1.");
+			if !(Decode(ImageBin2,PImage2ContentType) is SkiaSharp.SKImage) then Error("Unable to decode Image 2.");
+
 			PushEvent([PTabID], "ShowStep",
 			{
 				"isText": true,
