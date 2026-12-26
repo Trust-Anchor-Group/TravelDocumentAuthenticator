@@ -46,7 +46,7 @@ if exists(Posted) then
 <p>
 <label for="Endpoint">DeepFace Endpoint URL:</label>  
 <input type="url" id="Endpoint" name="Endpoint" autofocus required title="DeepFace Endpoint URL"
-	value='{{GetSetting("TAG.Identity.TravelDocuments.DeepFaceUrl","http://localhost:5000/")}}'/>
+	value="{{HtmlAttributeEncode(GetSetting("TAG.Identity.TravelDocuments.DeepFaceUrl","http://localhost:5000/"))}}"/>
 </p>
 
 <p>
@@ -156,7 +156,7 @@ if exists(Posted) then
 <p>
 <label for="Salt">Salt:</label>  
 <input type="text" id="Salt" name="Salt" 
-	value='{{Str(GetSetting("TAG.Identity.TravelDocuments.Salt",""))}}' required 
+	value="{{HtmlAttributeEncode(Str(GetSetting("TAG.Identity.TravelDocuments.Salt","")))}}" required 
 	title="Salt used in uniqueness hash digests calculation."/>
 </p>
 
